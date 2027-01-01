@@ -1,0 +1,23 @@
+[package]
+name = "dyeluxe-api"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[dependencies]
+actix-multipart = "0.8.5"
+actix-web = { version = "4.11.0", default-features = false, features = ["macros"] }
+actix-web-ratelimit = "0.1.2"
+argon2 = { version = "0.6.0", default-features = false, features = ["alloc", "password-hash"] }
+dotenvy = "0.15.7"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.140"
+serenity = { version = "0.12.5", default-features = false, features = ["builder", "client", "collector", "gateway", "http", "model", "native_tls_backend"] }
+sha2 = "0.11.3"
+ureq = "3.0.11"
+uuid = { version = "1.18.0", features = ["serde"] }
+
+[dev-dependencies]
+tempfile = "3"
